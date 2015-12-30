@@ -27,11 +27,13 @@ In the top-right of the console, select `Create New Application` and provide an 
 ***
 **4. Create a new Environment**
 
-The next several steps can be drastically different depending on your desired AWS application configuration.  Typically a BULLHORN Starter Kit is deployed as a Web Server, which is the configuration which we'll describe.
+The next several steps can be drastically different depending on your desired AWS application configuration.  Typically a BULLHORN Starter Kit is deployed as a Web Server, which is the configuration we'll describe.
 
 On the next page you should have two options `Create web server` and `Create worker`.  We want to choose `Create web server`.  The next page presents us with two dropdowns.  For `Predefined configuration`, we want to choose `Preconfigured > Tomcat`, and for `Evnrionment type`, we want `Single instance`.  Click `Next`.
 
 ![Elastic Beanstalk create environment](media/ElasticBeanstalkCreateEnvironment.png)
+
+***
 
 ![Elastic Beanstalk choose environment type](media/ElasticBeanstalkEnvironmentType.png)
 
@@ -39,7 +41,7 @@ Next we see the Application Version page.  Best practice is to start the environ
 
 ![Elastic Beanstalk application version](media/ElasticBeanstalkApplicationVersion.png)
 
-Next we give the environment a name and assign it an elasticbeanstalk URL.  Typically best practice is to just remove the suffix `-env` from the default value for both the environment name and URL, but we can name our app whatever we'd like if we have a reason to do something otherwise.  Keep in mind the Environment URL is the URL at which we'll be able to access our app, and thus (if we use a DNS) what we'll point to from our DNS provider.  You can also provide an optional Description here for the environment.
+Next we give the environment a name and assign it an elasticbeanstalk URL.  Typically best practice is to just remove the suffix `-env` from the default value for both the environment name and URL.  Keep in mind the Environment URL is the URL at which we'll be able to access our app, and thus (if we use a DNS) what we'll point to from our DNS provider.  You can also provide an optional Description here for the environment.
 
 ![Elastic Beanstalk environment name](media/ElasticBeanstalkEnvironmentName.png)
 
@@ -55,7 +57,7 @@ Clicking `Next` brings us to the `Environment Tags` page which allows us to set 
 
 ![Elastic Beanstalk environment tags](media/ElasticBeanstalkEnvironmentTags.png)
 
-We are presented with the `VPC configuration` page, where we choose what VPC, Subnet, and VPC Security Group we want to configure our application with.  You can find more information about setting up these AWS objects [here](http://docs.aws.amazon.com/AmazonVPC/latest/GettingStartedGuide/GetStarted.html).  Once we've chosen an appropriate VPC, Subnet, and the correct Security group, we just want to make sure that `Associate Public IP Address` is checked next to the VPC dropdown.
+We are presented with the `VPC configuration` page, where we choose what VPC, Subnet, and VPC Security Group we want to configure our application with.  You can find more information about setting up these AWS objects [here](http://docs.aws.amazon.com/AmazonVPC/latest/GettingStartedGuide/GetStarted.html).  Once we've chosen an appropriate VPC, Subnet, and the correct Security group, we just want to make sure that `Associate Public IP Address` is checked below the VPC dropdown.
 
 ![Elastic Beanstalk environment tags](media/ElasticBeanstalkVPC.png)
 
