@@ -65,7 +65,7 @@ After you click `Next` again, you are nearing the end of the configuration. The 
 
 ![Elastic Beanstalk permissions](media/ElasticBeanstalkPermissions.png)
 
-After clicking `Next`, youi can review all of the selected configuration items.  After confirming everything looks good, click `Launch`.
+After clicking `Next`, you can review all of the selected configuration items.  After confirming everything looks good, click `Launch`.
 
 ![Elastic Beanstalk application review](media/ElasticBeanstalkReview.png)
 
